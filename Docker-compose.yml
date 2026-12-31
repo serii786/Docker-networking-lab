@@ -1,0 +1,18 @@
+services:
+  ali:
+    image: ubuntu
+    container_name: ali
+    command: sleep infinity
+    networks:
+      - home
+
+  sara:
+    image: ubuntu
+    container_name: sara
+    command: sleep infinity
+    networks:
+      - home
+
+networks:
+  home:
+    driver: bridge
