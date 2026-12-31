@@ -1,0 +1,15 @@
+docker network ls
+docker network inspect bridge
+docker network create home
+docker network create office
+docker run -dit --name ali ubuntu
+docker run -dit --name sara ubuntu
+docker run -dit --name bilal --network office ubuntu
+docker inspect ali
+docker exec ali ping sara
+docker exec ali ping bilal
+docker network connect office ali
+docker run -dit --name host-test --network host ubuntu
+docker exec host-test ip addr
+ip addr
+python3 -m http.server 8080
